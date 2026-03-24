@@ -9,6 +9,7 @@
             href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@100..900&display=swap"
             rel="stylesheet">
         <link rel="stylesheet" href="css/style.css">
+        <script src="js/navbar.js" defer></script>
         <title>Document</title>
     </head>
     <body>
@@ -27,7 +28,7 @@
                 </nav>
                 <div class="actions">
                     <ul class="list-horizontale">
-                        <li><button><svg xmlns="http://www.w3.org/2000/svg"
+                        <li><button class="theme-btn"><svg xmlns="http://www.w3.org/2000/svg"
                                     viewBox="0 0 24 24"
                                     fill="currentColor"><path
                                         d="M12 18C8.68629 18 6 15.3137 6 12C6 8.68629 8.68629 6 12 6C15.3137 6 18 8.68629 18 12C18 15.3137 15.3137 18 12 18ZM12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16ZM11 1H13V4H11V1ZM11 20H13V23H11V20ZM3.51472 4.92893L4.92893 3.51472L7.05025 5.63604L5.63604 7.05025L3.51472 4.92893ZM16.9497 18.364L18.364 16.9497L20.4853 19.0711L19.0711 20.4853L16.9497 18.364ZM19.0711 3.51472L20.4853 4.92893L18.364 7.05025L16.9497 5.63604L19.0711 3.51472ZM5.63604 16.9497L7.05025 18.364L4.92893 20.4853L3.51472 19.0711L5.63604 16.9497ZM23 11V13H20V11H23ZM4 11V13H1V11H4Z"></path></svg></button></li>
@@ -50,7 +51,7 @@
                             alt="CPET JesMar" srcset></a>
                 </div>
                 <div class="actions">
-                    <button><svg xmlns="http://www.w3.org/2000/svg"
+                    <button class="navmenu-btn"><svg xmlns="http://www.w3.org/2000/svg"
                             viewBox="0 0 24 24" fill="currentColor"><path
                                 d="M12 3C10.9 3 10 3.9 10 5C10 6.1 10.9 7 12 7C13.1 7 14 6.1 14 5C14 3.9 13.1 3 12 3ZM12 17C10.9 17 10 17.9 10 19C10 20.1 10.9 21 12 21C13.1 21 14 20.1 14 19C14 17.9 13.1 17 12 17ZM12 10C10.9 10 10 10.9 10 12C10 13.1 10.9 14 12 14C13.1 14 14 13.1 14 12C14 10.9 13.1 10 12 10Z"></path></svg></button>
                     <div class="navmenu">
@@ -58,12 +59,6 @@
                             <li><a href class="navlink">L'école</a></li>
                             <li><a href class="navlink">Nos filières</a></li>
                             <li><a href class="navlink">Actualités</a></li>
-                            <li><a href class="navlink icone-link"><svg
-                                        xmlns="http://www.w3.org/2000/svg"
-                                        viewBox="0 0 24 24"
-                                        fill="currentColor"><path
-                                            d="M11 14.0619V20H13V14.0619C16.9463 14.554 20 17.9204 20 22H4C4 17.9204 7.05369 14.554 11 14.0619ZM12 13C8.685 13 6 10.315 6 7C6 3.685 8.685 1 12 1C15.315 1 18 3.685 18 7C18 10.315 15.315 13 12 13Z"></path></svg>Espace
-                                    parent</a></li>
                         </ul>
                         <ul class="list-horizontale">
                             <li><button><svg xmlns="http://www.w3.org/2000/svg"
@@ -136,14 +131,23 @@
                         compétences, les étudiants répondent aux besoins du
                         marché du travail. Cela améliore leur employabilité dès
                         la fin de leurs études.</p>
-                    <a href class="btn btn-blanc">Découvrez nos filières  →</a>
+                    <a href class="btn btn-vert">Découvrez nos filières →</a>
                 </div>
             </div>
-            <div class="container">
+            <div class="container bg2">
                 <div class="container-image">
                     <div class="image-forme-porte1">
                         <img src="imgs/invitbg.JPG"
                             alt>
+                    </div>
+                    <div class="image-arrondi" id="dwm">
+                        <img src="imgs/dwm.jpg" alt>
+                    </div>
+                    <div class="image-arrondi" id="com">
+                        <img src="imgs/com.JPG" alt>
+                    </div>
+                    <div class="image-arrondi" id="f4">
+                        <img src="imgs/f4.jpg" alt>
                     </div>
                 </div>
                 <div class="container-texte">
@@ -152,9 +156,11 @@
                             viewBox="0 0 24 24" fill="currentColor"><path
                                 d="M2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22H2L4.92893 19.0711C3.11929 17.2614 2 14.7614 2 12ZM6.82843 20H12C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 14.1524 4.85124 16.1649 6.34315 17.6569L7.75736 19.0711L6.82843 20ZM8 13H16C16 15.2091 14.2091 17 12 17C9.79086 17 8 15.2091 8 13Z"></path></svg>Votre
                         choix pour le futur</p>
-                    <h1 class="titres texte-bleu">Décroche ton BAC Professionnel / DT après le BEPC</h1>
-                    <a href class="btn btn-vert">Démarrer l'inscription
-                        →</a>
+                    <h1 class="titres texte-bleu">Décroche ton BAC Professionnel
+                        / DT après le BEPC</h1>
+                    <p class="btn-container"><a href
+                            class="btn btn-blanc">Classe ouverte 2nd
+                            →</a></p>
                 </div>
             </div>
         </main>
