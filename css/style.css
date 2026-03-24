@@ -1,0 +1,407 @@
+:root {
+    --primary-color: #39C252;
+    --bleu: #082736;
+    --background2: #0827360a;
+    --accent: rgb(255, 204, 0);
+    --neutre: white;
+    --texte: #333333;
+    --details: #3333338d;
+    --section-bg2: #0827360d;
+    --card-bg: white;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+/*Balises*/
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    z-index: 99;
+}
+
+.logo img {
+    width: 50px;
+}
+
+svg {
+    width: 20px;
+    height: 20px;
+}
+
+.actions button {
+    background: none;
+    color: var(--bleu);
+    border: none;
+    cursor: pointer;
+}
+
+.list-verticale li {
+    padding: 10px 5px;
+}
+
+.facebook img {
+    width: 30px;
+}
+
+.linkedin img {
+    width: 15px;
+}
+
+.tel1 img {
+    width: 20px;
+}
+
+.tel2 img {
+    width: 30px;
+}
+
+/**/
+
+/*Classes-Variables*/
+.body {
+    font-size: 1em;
+}
+
+.bold {
+    font-weight: 500;
+}
+
+.details {
+    font-size: 0.7em;
+}
+
+.titres {
+    font-family: 'Bungee', sans-serif;
+}
+
+.header {
+    font-size: 2.5em;
+}
+
+.hero-text .header {
+    margin: 15px 0;
+}
+
+.texte-vert {
+    color: var(--primary-color);
+}
+
+.texte-bleu {
+    color: var(--bleu);
+}
+
+.texte-gris {
+    color: var(--details);
+}
+
+.list-horizontale {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icone-link {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.icone-texte {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.navlink {
+    color: var(--bleu);
+    font-size: 0.8em;
+    position: relative;
+}
+
+.navlink:hover {
+    color: var(--primary-color);
+    transition: .5s ease;
+}
+
+.navlink::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background: var(--primary-color);
+    transform-origin: right;
+    transform: scaleX(0);
+    transition: transform .2s;
+}
+
+.navlink:hover::after {
+    transform-origin: left;
+    transform: scaleX(1);
+}
+
+.btn {
+    padding: 20px 30px;
+    font-size: 0.7em;
+    font-weight: 500;
+    border-radius: 21px;
+}
+
+.btn-vert {
+    background: var(--primary-color);
+    color: var(--neutre);
+}
+
+.btn-blanc {
+    background: var(--neutre);
+    border: 1px solid var(--primary-color);
+    color: var(--bleu);
+}
+
+.container-texte .body {
+    margin: 20px 0 60px 0;
+}
+
+/**/
+
+/*Id*/
+
+
+/**/
+
+
+/*Classes-container*/
+.desktop {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1% 6%;
+}
+
+.mobile {
+    width: 100%;
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1% 6%;
+}
+
+.navmenu {
+    position: absolute;
+    padding: 5px 5px;
+    border-radius: 7px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.178);
+    right: 1%;
+    z-index: 1;
+    background: var(--card-bg);
+}
+
+.navmenu .list-verticale {
+    border-bottom: 1px solid var(--primary-color);
+    margin: 0 0 15px 0;
+}
+
+.hero-section {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background: var(--section-bg2);
+    padding: 5% 6%;
+    gap: 20px;
+}
+
+.hero-text {
+    width: 65%;
+}
+
+.boutons {
+    display: flex;
+    gap: 5px;
+    padding: 20px 0;
+}
+
+.reseaux {
+    display: grid;
+    grid-template-columns: 80px 80px;
+    gap: 10px;
+}
+
+.reseau {
+    transition: .5s ease;
+}
+
+.reseau:hover {
+    transform: rotate(45deg);
+}
+
+.facebook {
+    border-radius: 14px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.096);
+    background: var(--card-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+}
+
+.linkedin {
+    border-radius: 14px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.096);
+    background: var(--card-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+}
+
+.tel1 {
+    border-radius: 14px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.096);
+    background: var(--card-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 60px;
+    height: 60px;
+}
+
+.tel2 {
+    border-radius: 14px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.096);
+    background: var(--card-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100px;
+    height: 100px;
+}
+
+.container {
+    display: flex;
+}
+
+.container-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80vw;
+    padding: 5% 6%;
+}
+
+.container-texte {
+    padding: 5% 6%;
+}
+
+.image-forme-porte {
+    position: relative;
+    width: 350px;
+    height: 50vh;
+    border-radius: 70px;
+    overflow: hidden;
+}
+
+.image-forme-porte img {
+    height: 100%;
+}
+
+.image-forme-porte1 {
+    position: relative;
+    width: 300px;
+    height: 70vh;
+    border-radius: 140px 140px 0 0;
+    overflow: hidden;
+}
+
+.image-forme-porte1 img {
+    height: 100%;
+}
+
+
+
+/**/
+
+@media (max-width: 768px) {
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display: flex;
+    }
+
+    .hero-section {
+        flex-direction: column;
+        justify-content: center;
+        align-items: baseline;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .boutons {
+        flex-direction: column;
+    }
+
+    .boutons li {
+        margin: 20px 0;
+    }
+
+    .header {
+        font-size: 1.5em;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .container-image {
+        width: 100%;
+    }
+}
+
+
+/*scroll bar*/
+/* Pour Chrome, Edge, Safari (WebKit) */
+::-webkit-scrollbar {
+    width: 3px;
+    height: 1px;
+}
+
+::-webkit-scrollbar:hover {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--texte);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-color);
+}
